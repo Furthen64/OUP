@@ -1,0 +1,42 @@
+NOTICES AND ATTRIBUTIONS
+
+This repository contains original OUP code and code derived from third-party
+open source projects.
+
+1. Microsoft Azure Samples - iot-edge-opc-plc
+
+Portions of this project are derived from:
+https://github.com/Azure-Samples/iot-edge-opc-plc
+
+License: MIT
+Copyright (c) Microsoft Corporation.
+
+The original Microsoft MIT license text is included at:
+licenses/Microsoft-Azure-Samples-iot-edge-opc-plc-MIT.txt
+
+2. OPC Foundation UA .NET Standard packages
+
+This project uses OPC Foundation .NET Standard OPC UA packages, including
+OPCFoundation.NetStandard.Opc.Ua.* packages.
+
+License: MIT / OPC Foundation MIT License
+Copyright: OPC Foundation, Inc.
+
+The OPC Foundation MIT license text is included at:
+licenses/OPCFoundationUA.NETStandard-MIT.txt
+
+3. Note about upstream NOTICE.txt
+
+The upstream Azure-Samples/iot-edge-opc-plc repository contains a NOTICE.txt
+file that has historically listed some OPCFoundation.NetStandard.Opc.Ua.*
+packages as OTHER and included older OPC Redistributables / RCL / GPLv2
+language.
+
+OUP does not copy that older OPC notice block for the newer MIT-licensed OPC
+Foundation NuGet packages it redistributes. OUP instead records the license
+shown by the redistributed OPC Foundation package versions and the OPC
+Foundation UA .NET Standard project license.
+
+If OUP later redistributes older OPC Foundation packages or source files under
+the older OPC Redistributables / RCL / GPLv2 licensing model, this notice file
+must be updated.
